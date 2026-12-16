@@ -73,5 +73,5 @@ Open the address shown in the terminal (usually http://localhost:5173).
 
 | | URL |
 |---|---|
-| Frontend | _FRONTEND_URL_ |
+| Frontend | https://data-retention-frontend.vercel.app |
 | Backend | https://data-retention-backend-1.onrender.com |
